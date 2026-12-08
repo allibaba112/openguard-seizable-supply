@@ -38,7 +38,7 @@ export async function getSnapshot(env: Env, f: typeof fetch = fetch): Promise<Sn
     const stored = env.SNAPSHOTS ? await env.SNAPSHOTS.get<Snapshot>("latest", "json") : null;
     if (stored) {
       const why = e instanceof HttpError ? e.message : "live read failed";
-      return { ...stored, source: "stored", warnings: [`Live data unavailable (${why}). Showing the stored snapshot from ${stored.asOf}.`, ...stored.warnings] };
+      return { ...stored, source: "stored", warnings: [`Live data unavailable (${why}${!(env.CG_API_KEY || "").trim() && /CoinGecko/.test(why) ? "; no CoinGecko key is set on this deployment yet" : ""}). Showing the stored snapshot from ${stored.asOf.slice(0, 16).replace("T", " ")} UTC.`, ...stored.warnings] };
     }
     throw e instanceof HttpError ? e : new HttpError(503, "Live data unavailable");
   }

@@ -18,8 +18,8 @@ for (const [w, h, mobile] of [[360, 780, true], [390, 844, true], [1280, 860, fa
   await shot(`${w}-1-hero`);
   await shot(`${w}-2-keys`, "#keys");
   if (wallet) {
-    await page.type("#addr", wallet);
-    await page.click("#wform button");
+    await page.$eval("#addr", (e, w) => { e.value = w; }, wallet);
+    await page.$eval("#wform", (f) => f.requestSubmit());
     await page.waitForSelector("#wresult .wsum, #wresult .err", { timeout: 20000 });
     await shot(`${w}-3-wallet`, "#wallet");
   }
