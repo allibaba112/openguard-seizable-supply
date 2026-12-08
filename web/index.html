@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Seizable Supply: how much Solana money sits under an issuer kill switch</title>
+<meta name="description" content="One live number: the dollars of Solana stablecoins and tokenized stocks an issuer key can freeze, pause or seize. Read from Solana mint accounts, priced by CoinGecko. Read-only.">
+<meta name="theme-color" content="#101114">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="OpenGuard Labs">
+<meta property="og:title" content="Seizable Supply: Solana money under issuer kill switches">
+<meta property="og:description" content="Which keys can freeze or seize Solana stablecoins and tokenized stocks, in dollars. Every figure links to the chain and to CoinGecko.">
+<meta property="og:image" content="/og.png">
+<meta property="og:url" content="/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Seizable Supply: Solana money under issuer kill switches">
+<meta name="twitter:image" content="/og.png">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+<script type="module" src="/app.js"></script>
+</head>
+<body>
+<header class="mast">
+  <a class="brand" href="/"><img src="/icon.svg" width="22" height="22" alt=""> OpenGuard <b>Seizable Supply</b></a>
+  <span id="status" class="status">live</span>
+</header>
+<main>
+  <section class="hero" aria-labelledby="hl">
+    <p class="kicker">Solana &middot; issuer kill switches</p>
+    <h1 id="hl"><span id="hl-number" class="figure">$&hellip;</span>
+      <span class="hl-text">of Solana stablecoins and tokenized stocks can be frozen, paused or taken by an issuer key, without the holder signing.</span></h1>
+    <div class="ruler" aria-hidden="true"></div>
+    <p class="asof"><span id="hl-asof">reading the chain</span> &middot; <a href="#method">method</a></p>
+    <div id="split" class="split" hidden>
+      <div class="bar" role="img" id="split-bar"><span class="seg seize" id="seg-seize"></span><span class="seg frz" id="seg-frz"></span></div>
+      <dl class="legend">
+        <div><dt><i class="sw seize"></i>Seize or burn</dt><dd id="lg-seize"></dd></div>
+        <div><dt><i class="sw frz"></i>Freeze or pause only</dt><dd id="lg-frz"></dd></div>
+        <div><dt><i class="sw none"></i>No kill switch</dt><dd id="lg-none"></dd></div>
+      </dl>
+    </div>
+    <div class="actions">
+      <a id="share" class="btn" href="https://x.com/intent/post" target="_blank" rel="noopener noreferrer">Share the number</a>
+      <a class="btn ghost" href="#wallet">Check your wallet</a>
+    </div>
+    <p id="warn" class="warn" role="status" hidden></p>
+  </section>
+
+  <section id="keys" class="sec" aria-labelledby="keys-h">
+    <p class="idx">01</p>
+    <h2 id="keys-h">The keys</h2>
+    <p class="sub">A single key can hold the same power over many tokens. Ranked by the dollars each key could freeze, pause or seize.</p>
+    <ol id="key-list" class="keys"><li class="muted">Loading&hellip;</li></ol>
+  </section>
+
+  <section id="wallet" class="sec" aria-labelledby="wallet-h">
+    <p class="idx">02</p>
+    <h2 id="wallet-h">Check your wallet</h2>
+    <p class="sub">Paste any Solana address. Read-only: nothing to connect or sign, and the address is not stored. Reads the wallet's standard (associated) token account for each tracked token.</p>
+    <form id="wform" novalidate>
+      <label for="addr" class="sr">Solana wallet address</label>
+      <input id="addr" name="address" type="text" inputmode="text" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="44" placeholder="Solana wallet address" enterkeyhint="go">
+      <button type="submit" class="btn">Check</button>
+    </form>
+    <div id="wresult" aria-live="polite"></div>
+  </section>
+
+  <section id="ledger" class="sec" aria-labelledby="ledger-h">
+    <p class="idx">03</p>
+    <h2 id="ledger-h">Token by token</h2>
+    <p class="sub">Tap a token for each power, the key that holds it, and links to check it yourself.</p>
+    <ol id="ledger-list" class="ledger"><li class="muted">Loading&hellip;</li></ol>
+    <details id="ledger-more" class="more" hidden><summary>Show all tokens</summary><ol id="ledger-rest" class="ledger"></ol></details>
+  </section>
+
+  <section id="changes" class="sec" aria-labelledby="changes-h">
+    <p class="idx">04</p>
+    <h2 id="changes-h">Change log</h2>
+    <p class="sub">A snapshot is stored once a day. When a power or key changes on any tracked token, it shows up here.</p>
+    <div id="change-body" class="muted">Loading&hellip;</div>
+  </section>
+
+  <section id="method" class="sec" aria-labelledby="method-h">
+    <p class="idx">05</p>
+    <h2 id="method-h">Method</h2>
+    <ul class="method">
+      <li><b>Powers</b> come from each token's mint account, read live from Solana RPC (<code>getMultipleAccounts</code>, jsonParsed): freeze authority, and the Token-2022 permanent delegate, pausable, transfer hook, transfer fee and scaled-balance extensions.</li>
+      <li><b>Kill switch</b> means freeze, pause or permanent delegate (move or burn from any account). Hooks and fees that are off today but can be switched on are listed, not counted.</li>
+      <li><b>Dollars</b> are Solana supply &times; CoinGecko USD price. If that is larger than CoinGecko's circulating market cap (issuer inventory on chain), the market cap is counted instead.</li>
+      <li><b>Token list</b>: 10 stablecoins and 40 xStocks, each mint checked against the issuer's own published address. Sources are linked on every row.</li>
+      <li><b>Capability, not misconduct.</b> Regulated issuers keep these powers to follow court orders and sanctions law. This page shows who could act, not that anyone has.</li>
+    </ul>
+    <p class="sub">Raw data: <a href="/api/v1/supply">/api/v1/supply</a> &middot; <a href="/api/v1/keys">/api/v1/keys</a> &middot; <a href="/api/v1/changes">/api/v1/changes</a></p>
+  </section>
+</main>
+<footer class="foot">
+  <p>Built by <a href="https://allibaba.pages.dev" rel="noopener">OpenGuard Labs</a> for the Superteam &times; CoinGecko Long Tail hackathon. Data: Solana RPC and the CoinGecko API. Not financial or legal advice.</p>
+</footer>
+</body>
+</html>

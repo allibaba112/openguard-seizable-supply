@@ -1,0 +1,352 @@
+[
+{
+"id": "tether",
+"symbol": "usdt",
+"current_price": 0.999509,
+"market_cap": 171808858371,
+"last_updated": "2026-12-08T22:52:58.000Z"
+},
+{
+"id": "usd-coin",
+"symbol": "usdc",
+"current_price": 0.999731,
+"market_cap": 69269378737,
+"last_updated": "2026-12-08T22:52:58.000Z"
+},
+{
+"id": "usds",
+"symbol": "usds",
+"current_price": 1.0,
+"market_cap": 7227135699,
+"last_updated": "2026-12-08T22:52:58.000Z"
+},
+{
+"id": "ethena-usde",
+"symbol": "usde",
+"current_price": 0.999534,
+"market_cap": 4573924247,
+"last_updated": "2026-12-08T22:52:58.000Z"
+},
+{
+"id": "global-dollar",
+"symbol": "usdg",
+"current_price": 1.0,
+"market_cap": 2497551747,
+"last_updated": "2026-12-08T22:52:58.000Z"
+},
+{
+"id": "paypal-usd",
+"symbol": "pyusd",
+"current_price": 1.0,
+"market_cap": 2444981716,
+"last_updated": "2026-12-08T22:52:58.000Z"
+},
+{
+"id": "ondo-us-dollar-yield",
+"symbol": "usdy",
+"current_price": 1.16,
+"market_cap": 2361801447,
+"last_updated": "2026-12-08T22:52:58.000Z"
+},
+{
+"id": "usd1-wlfi",
+"symbol": "usd1",
+"current_price": 0.999039,
+"market_cap": 2121593029,
+"last_updated": "2026-12-08T22:52:58.000Z"
+},
+{
+"id": "euro-coin",
+"symbol": "eurc",
+"current_price": 1.086,
+"market_cap": 510239913,
+"last_updated": "2026-12-08T22:52:58.000Z"
+},
+{
+"id": "nvidia-xstock",
+"symbol": "nvdax",
+"current_price": 130.7,
+"market_cap": 121996071,
+"last_updated": "2026-12-08T22:52:58.000Z"
+},
+{
+"id": "circle-xstock",
+"symbol": "crclx",
+"current_price": 46.65,
+"market_cap": 101078743,
+"last_updated": "2026-12-08T22:52:58.000Z"
+},
+{
+"id": "strategy-pp-variable-xstock",
+"symbol": "strcx",
+"current_price": 90.42,
+"market_cap": 95359110,
+"last_updated": "2026-12-08T22:52:58.000Z"
+},
+{
+"id": "sp500-xstock",
+"symbol": "spyx",
+"current_price": 723.22,
+"market_cap": 81964418,
+"last_updated": "2026-12-08T22:52:58.000Z"
+},
+{
+"id": "microstrategy-xstock",
+"symbol": "mstrx",
+"current_price": 64.31,
+"market_cap": 80800695,
+"last_updated": "2026-12-08T22:52:58.000Z"
+},
+{
+"id": "nasdaq-xstock",
+"symbol": "qqqx",
+"current_price": 649.52,
+"market_cap": 79385500,
+"last_updated": "2026-12-08T22:52:58.000Z"
+},
+{
+"id": "spacex-xstocks",
+"symbol": "spcxx",
+"current_price": 134.16,
+"market_cap": 76197897,
+"last_updated": "2026-12-08T22:52:58.000Z"
+},
+{
+"id": "alphabet-xstock",
+"symbol": "googlx",
+"current_price": 285.38,
+"market_cap": 65156504,
+"last_updated": "2026-12-08T22:52:58.000Z"
+},
+{
+"id": "tesla-xstock",
+"symbol": "tslax",
+"current_price": 363.76,
+"market_cap": 58803983,
+"last_updated": "2026-12-08T22:52:58.000Z"
+},
+{
+"id": "anthropic-xstock",
+"symbol": "antx",
+"current_price": 115.78,
+"market_cap": 25739544,
+"last_updated": "2026-12-08T22:52:58.000Z"
+},
+{
+"id": "intel-xstock",
+"symbol": "intcx",
+"current_price": 55.01,
+"market_cap": 24330923,
+"last_updated": "2026-12-08T22:52:58.000Z"
+},
+{
+"id": "paxos-standard",
+"symbol": "usdp",
+"current_price": 0.996305,
+"market_cap": 22200509,
+"last_updated": "2026-12-08T22:52:58.000Z"
+},
+{
+"id": "sandisk-corporation-xstock",
+"symbol": "sndkx",
+"current_price": 89.26,
+"market_cap": 21333032,
+"last_updated": "2026-12-08T22:52:58.000Z"
+},
+{
+"id": "apple-xstock",
+"symbol": "aaplx",
+"current_price": 353.45,
+"market_cap": 12701763,
+"last_updated": "2026-12-08T22:52:58.000Z"
+},
+{
+"id": "coinbase-xstock",
+"symbol": "coinx",
+"current_price": 98.46,
+"market_cap": 11022590,
+"last_updated": "2026-12-08T22:52:58.000Z"
+},
+{
+"id": "sk-hynix-xstock",
+"symbol": "skhyx",
+"current_price": 128.22,
+"market_cap": 10403682,
+"last_updated": "2026-12-08T22:52:58.000Z"
+},
+{
+"id": "amazon-xstock",
+"symbol": "amznx",
+"current_price": 258.79,
+"market_cap": 10000924,
+"last_updated": "2026-12-08T22:52:58.000Z"
+},
+{
+"id": "gold-xstock",
+"symbol": "gldx",
+"current_price": 344.18,
+"market_cap": 9671493,
+"last_updated": "2026-12-08T22:52:58.000Z"
+},
+{
+"id": "meta-xstock",
+"symbol": "metax",
+"current_price": 657.94,
+"market_cap": 9142758,
+"last_updated": "2026-12-08T22:52:58.000Z"
+},
+{
+"id": "robinhood-xstock",
+"symbol": "hoodx",
+"current_price": 69.13,
+"market_cap": 7785361,
+"last_updated": "2026-12-08T22:52:58.000Z"
+},
+{
+"id": "microsoft-xstock",
+"symbol": "msftx",
+"current_price": 471.38,
+"market_cap": 7170885,
+"last_updated": "2026-12-08T22:52:58.000Z"
+},
+{
+"id": "tqqq-xstock",
+"symbol": "tqqqx",
+"current_price": 47.86,
+"market_cap": 7076187,
+"last_updated": "2026-12-08T22:52:58.000Z"
+},
+{
+"id": "amd-xstock",
+"symbol": "amdx",
+"current_price": 418.95,
+"market_cap": 6254723,
+"last_updated": "2026-12-08T22:52:58.000Z"
+},
+{
+"id": "marvell-xstock",
+"symbol": "mrvlx",
+"current_price": 145.72,
+"market_cap": 5755845,
+"last_updated": "2026-12-08T22:52:58.000Z"
+},
+{
+"id": "broadcom-xstock",
+"symbol": "avgox",
+"current_price": 313.23,
+"market_cap": 5432450,
+"last_updated": "2026-12-08T22:52:58.000Z"
+},
+{
+"id": "tsmc-xstock",
+"symbol": "tsmx",
+"current_price": 341.52,
+"market_cap": 5065951,
+"last_updated": "2026-12-08T22:52:58.000Z"
+},
+{
+"id": "oracle-xstock",
+"symbol": "orclx",
+"current_price": 95.25,
+"market_cap": 3627698,
+"last_updated": "2026-12-08T22:52:58.000Z"
+},
+{
+"id": "palantir-xstock",
+"symbol": "pltrx",
+"current_price": 184.29,
+"market_cap": 2894979,
+"last_updated": "2026-12-08T22:52:58.000Z"
+},
+{
+"id": "bitmine-xstock",
+"symbol": "bmnrx",
+"current_price": 11.21,
+"market_cap": 2893972,
+"last_updated": "2026-12-08T22:52:58.000Z"
+},
+{
+"id": "berkshire-hathaway-xstock",
+"symbol": "brk.bx",
+"current_price": 576.5,
+"market_cap": 2273630,
+"last_updated": "2026-12-08T22:52:58.000Z"
+},
+{
+"id": "netflix-xstock",
+"symbol": "nflxx",
+"current_price": 59.34,
+"market_cap": 2220209,
+"last_updated": "2026-12-08T22:52:58.000Z"
+},
+{
+"id": "gamestop-xstock",
+"symbol": "gmex",
+"current_price": 24.66,
+"market_cap": 1995032,
+"last_updated": "2026-12-08T22:52:58.000Z"
+},
+{
+"id": "mcdonald-s-xstock",
+"symbol": "mcdx",
+"current_price": 284.13,
+"market_cap": 1860470,
+"last_updated": "2026-12-08T22:52:58.000Z"
+},
+{
+"id": "ishares-silver-trust-xstock",
+"symbol": "slvx",
+"current_price": 40.72,
+"market_cap": 1762897,
+"last_updated": "2026-12-08T22:52:58.000Z"
+},
+{
+"id": "vanguard-xstock",
+"symbol": "vtix",
+"current_price": 351.08,
+"market_cap": 1671404,
+"last_updated": "2026-12-08T22:52:58.000Z"
+},
+{
+"id": "eli-lilly-xstock",
+"symbol": "llyx",
+"current_price": 1425.01,
+"market_cap": 1272504,
+"last_updated": "2026-12-08T22:52:58.000Z"
+},
+{
+"id": "asml-xstock",
+"symbol": "asmlx",
+"current_price": 1340.74,
+"market_cap": 1225497,
+"last_updated": "2026-12-08T22:52:58.000Z"
+},
+{
+"id": "mara-xstock",
+"symbol": "marax",
+"current_price": 4.66,
+"market_cap": 1212872,
+"last_updated": "2026-12-08T22:52:58.000Z"
+},
+{
+"id": "coca-cola-xstock",
+"symbol": "kox",
+"current_price": 97.15,
+"market_cap": 1200340,
+"last_updated": "2026-12-08T22:52:58.000Z"
+},
+{
+"id": "international-business-machines-xstock",
+"symbol": "ibmx",
+"current_price": 280.38,
+"market_cap": 1105509,
+"last_updated": "2026-12-08T22:52:58.000Z"
+},
+{
+"id": "applovin-xstock",
+"symbol": "appx",
+"current_price": 430.69,
+"market_cap": 1098560,
+"last_updated": "2026-12-08T22:52:58.000Z"
+}
+]

@@ -1,0 +1,30 @@
+{
+  "name": "openguard-seizable-supply",
+  "version": "0.1.0",
+  "private": true,
+  "description": "OpenGuard Seizable Supply: how many dollars of Solana stablecoins and tokenized stocks sit under issuer kill-switch powers, and which keys hold them. Solana RPC + CoinGecko API.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "build": "esbuild web/app.ts --bundle --minify --format=esm --target=es2022 --outfile=public/app.js && cp web/index.html web/style.css web/icon.svg public/",
+    "typecheck": "tsc --noEmit && tsc --noEmit -p web",
+    "test": "node --test test/*.test.ts",
+    "dev": "npm run build && wrangler dev",
+    "screenshots": "node scripts/screenshots.mjs"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261203.1",
+    "@types/node": "^26.6.11",
+    "esbuild": "^0.28.2",
+    "puppeteer-core": "^26.0.0",
+    "typescript": "^7.0.2",
+    "wrangler": "^4.171.0"
+  },
+  "allowScripts": {
+    "workerd@1.20261207.1": true,
+    "esbuild@0.28.2": true
+  }
+}
