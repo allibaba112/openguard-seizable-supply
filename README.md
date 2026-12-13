@@ -4,7 +4,16 @@
 
 Built for the Superteam × CoinGecko **Long Tail** hackathon, Analytics track. Read-only. No wallet connection.
 
-![Hero at 390px](docs/screens/390-1-hero.png)
+**Live app:** https://openguard-seizable-supply.allibaba112.workers.dev  
+**Demo video (1:39, on X):** https://x.com/OpenGuardLabs/status/2130529051307655555
+
+<p>
+<img src="docs/screens/390-1-hero.png" width="180" alt="Headline at 390px: the live dollar figure under an issuer kill switch">
+<img src="docs/screens/390-2-keys.png" width="180" alt="The keys at 390px: keys ranked by the dollars they could freeze, pause or seize">
+<img src="docs/screens/390-3-wallet.png" width="180" alt="Check your wallet at 390px: dollars under a kill switch and a frozen account">
+</p>
+
+<img src="docs/screens/1280-4-ledger.png" width="720" alt="Token-by-token ledger at 1280px: supply, CoinGecko price, each power and its key, and verify links">
 
 ## What it shows
 
