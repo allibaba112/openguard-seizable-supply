@@ -16,7 +16,7 @@
     "screenshots": "node scripts/screenshots.mjs"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^5.20261203.1",
+    "@cloudflare/workers-types": "^5.20261217.1",
     "@types/node": "^26.6.11",
     "esbuild": "^0.28.2",
     "puppeteer-core": "^26.0.0",
